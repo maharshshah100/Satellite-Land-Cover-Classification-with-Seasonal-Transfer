@@ -1,0 +1,8 @@
+ROIs*/
+*.tar.gz
+*.tif
+*.keras
+*.npy
+__pycache__/
+venv/
+.ipynb_checkpoints/
